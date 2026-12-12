@@ -1,0 +1,3649 @@
+{
+  "sv_sj": {
+    "engine": "BAS WebMAUS (swe-SE) + Onset Refine",
+    "word": "sju",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.22,
+        "xsampa": "x\\",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.48,
+        "xsampa": "}:",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.7421,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_tj": {
+    "engine": "BAS WebMAUS (swe-SE) + Phonetic Map",
+    "word": "tjugo",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.17,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.17,
+        "endSec": 0.24,
+        "xsampa": "s",
+        "ipa": "ɕ"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.41,
+        "xsampa": "}:",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.55,
+        "xsampa": "g",
+        "ipa": "ɡ"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.69,
+        "xsampa": "U",
+        "ipa": "ʊ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.9244,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_retro_s": {
+    "engine": "BAS WebMAUS (swe-SE) + Phonetic Map",
+    "word": "fors",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.17,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.17,
+        "endSec": 0.25,
+        "xsampa": "f",
+        "ipa": "f"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.43,
+        "xsampa": "O",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.43,
+        "endSec": 0.7,
+        "xsampa": "s",
+        "ipa": "ʂ"
+      },
+      {
+        "startSec": 0.7,
+        "endSec": 0.8196,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_retro_t": {
+    "engine": "BAS WebMAUS (swe-SE) + Phonetic Map",
+    "word": "karta",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.42,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.42,
+        "endSec": 0.62,
+        "xsampa": "A:",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.62,
+        "endSec": 0.75,
+        "xsampa": "t",
+        "ipa": "ʈ"
+      },
+      {
+        "startSec": 0.75,
+        "endSec": 0.93,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.93,
+        "endSec": 1.0059,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_y": {
+    "engine": "BAS WebMAUS (swe-SE)",
+    "word": "ny",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.14,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.4,
+        "xsampa": "y:",
+        "ipa": "yː"
+      },
+      {
+        "startSec": 0.4,
+        "endSec": 0.5163,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_ubar": {
+    "engine": "BAS WebMAUS (swe-SE)",
+    "word": "nu",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.2,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.5,
+        "xsampa": "}:",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.5816,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_i": {
+    "engine": "BAS WebMAUS (swe-SE)",
+    "word": "ni",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.18,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.39,
+        "xsampa": "i:",
+        "ipa": "iː"
+      },
+      {
+        "startSec": 0.39,
+        "endSec": 0.5546,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_sv_stjarna": {
+    "engine": "BAS WebMAUS (swe-SE) + Phonetic Map",
+    "word": "stjärna",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.39,
+        "xsampa": "x\\",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.39,
+        "endSec": 0.46,
+        "xsampa": "E:",
+        "ipa": "æː"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.74,
+        "xsampa": "n",
+        "ipa": "ɳ"
+      },
+      {
+        "startSec": 0.74,
+        "endSec": 0.93,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.93,
+        "endSec": 1.0073,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_sv_skjuta": {
+    "engine": "BAS WebMAUS (swe-SE)",
+    "word": "skjuta",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.16,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.16,
+        "endSec": 0.23,
+        "xsampa": "x\\",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.38,
+        "xsampa": "}:",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.62,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.62,
+        "endSec": 0.75,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.75,
+        "endSec": 0.8536,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_n": {
+    "engine": "BAS WebMAUS (swe-SE)",
+    "word": "nu",
+    "lang": "swe-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.2,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.5,
+        "xsampa": "}:",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.5816,
+        "xsampa": "<p:>",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_u": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ko",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.33,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.46,
+        "xsampa": "uː",
+        "ipa": "uː"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.9091,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_e": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "se",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.31,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.37,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.5,
+        "xsampa": "eː",
+        "ipa": "eː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.7721,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_oe_long": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "söt",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.15,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.15,
+        "endSec": 0.21,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.3,
+        "xsampa": "øː",
+        "ipa": "øː"
+      },
+      {
+        "startSec": 0.3,
+        "endSec": 0.35,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.7246,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_o_long": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "gå",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.16,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.16,
+        "endSec": 0.21,
+        "xsampa": "ɡ",
+        "ipa": "ɡ"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.44,
+        "xsampa": "oː",
+        "ipa": "oː"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.7248,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_eh_long": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "läsa",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.35,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.41,
+        "xsampa": "ɛː",
+        "ipa": "ɛː"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.49,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.49,
+        "endSec": 0.59,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.59,
+        "endSec": 0.7564,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_a_long": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "mat",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.22,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.27,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.27,
+        "endSec": 0.46,
+        "xsampa": "ɑː",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.51,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.9916,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_i_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "sitta",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.48,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.54,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.6,
+        "xsampa": "ɪ",
+        "ipa": "ɪ"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.65,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.65,
+        "endSec": 0.71,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.71,
+        "endSec": 0.7797,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_obar_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "hund",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.29,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.35,
+        "xsampa": "h",
+        "ipa": "h"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.6,
+        "xsampa": "ɵ",
+        "ipa": "ɵ"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.77,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.77,
+        "endSec": 0.82,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.82,
+        "endSec": 1.0326,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_u_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ost",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.23,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.5,
+        "xsampa": "ʊ",
+        "ipa": "ʊ"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.59,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.59,
+        "endSec": 0.64,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.64,
+        "endSec": 0.9829,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_eh_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ett",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.2,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.29,
+        "xsampa": "ɛ",
+        "ipa": "ɛ"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.36,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.7934,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_oe_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "förr",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.22,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.28,
+        "xsampa": "f",
+        "ipa": "f"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.36,
+        "xsampa": "œ",
+        "ipa": "œ"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.46,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.8291,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_o_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "komma",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.09,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.09,
+        "endSec": 0.14,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.24,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.42,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.42,
+        "endSec": 0.56,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 0.8429,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_a_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "katt",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.28,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.37,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.42,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.42,
+        "endSec": 0.8277,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_ae_long": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "här",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.16,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.16,
+        "endSec": 0.22,
+        "xsampa": "h",
+        "ipa": "h"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.37,
+        "xsampa": "æː",
+        "ipa": "æː"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.58,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.58,
+        "endSec": 0.8781,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_ng": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "lång",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.41,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.56,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 0.68,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.68,
+        "endSec": 0.76,
+        "xsampa": "ŋ",
+        "ipa": "ŋ"
+      },
+      {
+        "startSec": 0.76,
+        "endSec": 1.2414,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_r": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "röd",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.11,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.25,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.41,
+        "xsampa": "øː",
+        "ipa": "øː"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.46,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 1.1489,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_l": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "liv",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.39,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.39,
+        "endSec": 0.51,
+        "xsampa": "iː",
+        "ipa": "iː"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.63,
+        "xsampa": "v",
+        "ipa": "v"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.951,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_retro_d": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "bord",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.25,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.3,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.3,
+        "endSec": 0.43,
+        "xsampa": "uː",
+        "ipa": "uː"
+      },
+      {
+        "startSec": 0.43,
+        "endSec": 0.48,
+        "xsampa": "ɖ",
+        "ipa": "ɖ"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.8516,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_retro_n": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "stjärna",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.13,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.13,
+        "endSec": 0.37,
+        "xsampa": "ɧ",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.5,
+        "xsampa": "æː",
+        "ipa": "æː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.8,
+        "xsampa": "ɳ",
+        "ipa": "ɳ"
+      },
+      {
+        "startSec": 0.8,
+        "endSec": 0.86,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.86,
+        "endSec": 1.0073,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_retro_l": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "karl",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.12,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.18,
+        "xsampa": "ɑː",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.51,
+        "xsampa": "ɭ",
+        "ipa": "ɭ"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.7388,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_p": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "på",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.13,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.13,
+        "endSec": 0.18,
+        "xsampa": "p",
+        "ipa": "p"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.36,
+        "xsampa": "oː",
+        "ipa": "oː"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.5109,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_b": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "bo",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.1,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.15,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.15,
+        "endSec": 0.29,
+        "xsampa": "uː",
+        "ipa": "uː"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.8055,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_t": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ta",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.09,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.09,
+        "endSec": 0.14,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.28,
+        "xsampa": "ɑː",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.5062,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_d": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "du",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.12,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.17,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.17,
+        "endSec": 0.36,
+        "xsampa": "ʉː",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.5813,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_k": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ko",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.33,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.46,
+        "xsampa": "uː",
+        "ipa": "uː"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.9091,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_g": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "gå",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.16,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.16,
+        "endSec": 0.21,
+        "xsampa": "ɡ",
+        "ipa": "ɡ"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.44,
+        "xsampa": "oː",
+        "ipa": "oː"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.7248,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_f": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "fot",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.28,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.34,
+        "xsampa": "f",
+        "ipa": "f"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.44,
+        "xsampa": "uː",
+        "ipa": "uː"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.49,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.49,
+        "endSec": 1.0829,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_v": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "vi",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.27,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.27,
+        "endSec": 0.32,
+        "xsampa": "v",
+        "ipa": "v"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.59,
+        "xsampa": "iː",
+        "ipa": "iː"
+      },
+      {
+        "startSec": 0.59,
+        "endSec": 0.7391,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_s": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "se",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.31,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.37,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.5,
+        "xsampa": "eː",
+        "ipa": "eː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.7721,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_h": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "hus",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.31,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.37,
+        "xsampa": "h",
+        "ipa": "h"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.5,
+        "xsampa": "ʉː",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.56,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 1.1382,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_m": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "mat",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.22,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.27,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.27,
+        "endSec": 0.46,
+        "xsampa": "ɑː",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.51,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.9916,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_j": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "ja",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.09,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.09,
+        "endSec": 0.13,
+        "xsampa": "j",
+        "ipa": "j"
+      },
+      {
+        "startSec": 0.13,
+        "endSec": 0.31,
+        "xsampa": "ɑː",
+        "ipa": "ɑː"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.501,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_i": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "сік",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.1,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.36,
+        "xsampa": "sʲ",
+        "ipa": "sʲ"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.5,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.55,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.8179,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_y_vowel": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "син",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.12,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.37,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.54,
+        "xsampa": "ɪ",
+        "ipa": "ɪ"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.72,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.72,
+        "endSec": 0.8919,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_e": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "день",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.16,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.16,
+        "endSec": 0.21,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.38,
+        "xsampa": "ɛ",
+        "ipa": "ɛ"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.6,
+        "xsampa": "nʲ",
+        "ipa": "nʲ"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.7046,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_a": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "мама",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.11,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.36,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.63,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.69,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.8071,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_o": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "сон",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.11,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.34,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.55,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.71,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.71,
+        "endSec": 0.8269,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_u": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дуб",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.21,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.26,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.26,
+        "endSec": 0.51,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.56,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 0.7943,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_h": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "гора",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.18,
+        "xsampa": "ɦ",
+        "ipa": "ɦ"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.35,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.67,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.67,
+        "endSec": 0.73,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.73,
+        "endSec": 0.8562,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_g": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "ґанок",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.11,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.2,
+        "xsampa": "ɡ",
+        "ipa": "ɡ"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.37,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.54,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.6,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.65,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.65,
+        "endSec": 0.8931,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_x": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "хата",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.25,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.31,
+        "xsampa": "x",
+        "ipa": "x"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.52,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.52,
+        "endSec": 0.69,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.81,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.81,
+        "endSec": 0.9679,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_v": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "вода",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.09,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.09,
+        "endSec": 0.2,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.33,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.47,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.47,
+        "endSec": 0.73,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.73,
+        "endSec": 0.8698,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_w": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "вовк",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.22,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.22,
+        "endSec": 0.27,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.27,
+        "endSec": 0.41,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.45,
+        "xsampa": "w",
+        "ipa": "w"
+      },
+      {
+        "startSec": 0.45,
+        "endSec": 0.5,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.9314,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_sh": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "школа",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.33,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.39,
+        "xsampa": "ʃ",
+        "ipa": "ʃ"
+      },
+      {
+        "startSec": 0.39,
+        "endSec": 0.44,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.69,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.83,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.83,
+        "endSec": 0.89,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.89,
+        "endSec": 1.0477,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_zh": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "життя",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.23,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.28,
+        "xsampa": "ʒ",
+        "ipa": "ʒ"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.34,
+        "xsampa": "ɪ",
+        "ipa": "ɪ"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.58,
+        "xsampa": "tʲ",
+        "ipa": "tʲ"
+      },
+      {
+        "startSec": 0.58,
+        "endSec": 0.82,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.82,
+        "endSec": 0.9559,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_ch": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "час",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.12,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.23,
+        "xsampa": "t͡ʃ",
+        "ipa": "t͡ʃ"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.49,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.49,
+        "endSec": 0.7,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.7,
+        "endSec": 0.8238,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_dzh": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "бджола",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.1,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.18,
+        "xsampa": "d͡ʒ",
+        "ipa": "d͡ʒ"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.24,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.32,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.86,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.86,
+        "endSec": 0.9715,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_dz_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дзвін",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.28,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.37,
+        "xsampa": "d͡z",
+        "ipa": "d͡z"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.52,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.52,
+        "endSec": 0.71,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.71,
+        "endSec": 0.88,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.88,
+        "endSec": 1.2338,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_t_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "тінь",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.32,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.37,
+        "xsampa": "tʲ",
+        "ipa": "tʲ"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.52,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.52,
+        "endSec": 0.65,
+        "xsampa": "nʲ",
+        "ipa": "nʲ"
+      },
+      {
+        "startSec": 0.65,
+        "endSec": 0.8459,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_d_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дякую",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.27,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.27,
+        "endSec": 0.36,
+        "xsampa": "dʲ",
+        "ipa": "dʲ"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.53,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.53,
+        "endSec": 0.67,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.67,
+        "endSec": 0.73,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.73,
+        "endSec": 0.86,
+        "xsampa": "j",
+        "ipa": "j"
+      },
+      {
+        "startSec": 0.86,
+        "endSec": 0.92,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.92,
+        "endSec": 1.2493,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_n_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "ніч",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.19,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.19,
+        "endSec": 0.24,
+        "xsampa": "nʲ",
+        "ipa": "nʲ"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.55,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.63,
+        "xsampa": "t͡ʃ",
+        "ipa": "t͡ʃ"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.9578,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_s_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "сіль",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.32,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.38,
+        "xsampa": "sʲ",
+        "ipa": "sʲ"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.5,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.62,
+        "xsampa": "lʲ",
+        "ipa": "lʲ"
+      },
+      {
+        "startSec": 0.62,
+        "endSec": 0.8739,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_z_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "зірка",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.25,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.4,
+        "xsampa": "zʲ",
+        "ipa": "zʲ"
+      },
+      {
+        "startSec": 0.4,
+        "endSec": 0.66,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.66,
+        "endSec": 0.74,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.74,
+        "endSec": 0.87,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.87,
+        "endSec": 0.95,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.95,
+        "endSec": 1.1379,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_ts_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "ціна",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.21,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.29,
+        "xsampa": "t͡sʲ",
+        "ipa": "t͡sʲ"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.51,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.72,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.72,
+        "endSec": 0.78,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.78,
+        "endSec": 0.9304,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_dz_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дзьоб",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.32,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.4,
+        "xsampa": "d͡zʲ",
+        "ipa": "d͡zʲ"
+      },
+      {
+        "startSec": 0.4,
+        "endSec": 0.6,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.65,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.65,
+        "endSec": 0.9002,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_l_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "літо",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.1,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.23,
+        "xsampa": "lʲ",
+        "ipa": "lʲ"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.38,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.57,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.57,
+        "endSec": 0.66,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.66,
+        "endSec": 0.8114,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_r_soft": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "річка",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.14,
+        "xsampa": "rʲ",
+        "ipa": "rʲ"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.35,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.43,
+        "xsampa": "t͡ʃ",
+        "ipa": "t͡ʃ"
+      },
+      {
+        "startSec": 0.43,
+        "endSec": 0.57,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.57,
+        "endSec": 0.63,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.7997,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_t_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "там",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.11,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.2,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.2,
+        "endSec": 0.37,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.37,
+        "endSec": 0.4778,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_d_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дуб",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.21,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.26,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.26,
+        "endSec": 0.51,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.51,
+        "endSec": 0.56,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 0.7943,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_n_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "наш",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.11,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.43,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.43,
+        "endSec": 0.49,
+        "xsampa": "ʃ",
+        "ipa": "ʃ"
+      },
+      {
+        "startSec": 0.49,
+        "endSec": 0.7482,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_s_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "сон",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.11,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.34,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.55,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.71,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.71,
+        "endSec": 0.8269,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_z_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "зима",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.24,
+        "xsampa": "z",
+        "ipa": "z"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.58,
+        "xsampa": "ɪ",
+        "ipa": "ɪ"
+      },
+      {
+        "startSec": 0.58,
+        "endSec": 0.63,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.69,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.8507,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_ts_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "цар",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.25,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.34,
+        "xsampa": "t͡s",
+        "ipa": "t͡s"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.49,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.49,
+        "endSec": 0.6,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.6,
+        "endSec": 0.7656,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_l_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "лампа",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.11,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.5,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.55,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.55,
+        "endSec": 0.67,
+        "xsampa": "p",
+        "ipa": "p"
+      },
+      {
+        "startSec": 0.67,
+        "endSec": 0.83,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.83,
+        "endSec": 0.9929,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_r_hard": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "рука",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.14,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.24,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.44,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.62,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.62,
+        "endSec": 0.8288,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_p": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "папа",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.26,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.26,
+        "endSec": 0.31,
+        "xsampa": "p",
+        "ipa": "p"
+      },
+      {
+        "startSec": 0.31,
+        "endSec": 0.39,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.39,
+        "endSec": 0.48,
+        "xsampa": "p",
+        "ipa": "p"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.64,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.64,
+        "endSec": 0.9993,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_b": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "батько",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.12,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.41,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.41,
+        "endSec": 0.46,
+        "xsampa": "tʲ",
+        "ipa": "tʲ"
+      },
+      {
+        "startSec": 0.46,
+        "endSec": 0.71,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.71,
+        "endSec": 0.83,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.83,
+        "endSec": 0.9785,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_m": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "мама",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.06,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.06,
+        "endSec": 0.11,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.36,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.36,
+        "endSec": 0.63,
+        "xsampa": "m",
+        "ipa": "m"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.69,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 0.8071,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_f": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "факт",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.11,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.11,
+        "endSec": 0.17,
+        "xsampa": "f",
+        "ipa": "f"
+      },
+      {
+        "startSec": 0.17,
+        "endSec": 0.38,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.43,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.43,
+        "endSec": 0.48,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.8148,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_k": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "кава",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.08,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.08,
+        "endSec": 0.13,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.13,
+        "endSec": 0.35,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.35,
+        "endSec": 0.57,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.57,
+        "endSec": 0.63,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.7389,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "uk_j": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "яблуко",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.15,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.15,
+        "endSec": 0.19,
+        "xsampa": "j",
+        "ipa": "j"
+      },
+      {
+        "startSec": 0.19,
+        "endSec": 0.33,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.38,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.42,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.42,
+        "endSec": 0.48,
+        "xsampa": "u",
+        "ipa": "u"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.53,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.53,
+        "endSec": 0.59,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.59,
+        "endSec": 1.0052,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_sv_vastkustskt": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "västkustskt",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.14,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.14,
+        "endSec": 0.18,
+        "xsampa": "v",
+        "ipa": "v"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.26,
+        "xsampa": "ɛ",
+        "ipa": "ɛ"
+      },
+      {
+        "startSec": 0.26,
+        "endSec": 0.4,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.4,
+        "endSec": 0.44,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.58,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.58,
+        "endSec": 0.63,
+        "xsampa": "ɵ",
+        "ipa": "ɵ"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.68,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.68,
+        "endSec": 0.72,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.72,
+        "endSec": 0.77,
+        "xsampa": "s",
+        "ipa": "s"
+      },
+      {
+        "startSec": 0.77,
+        "endSec": 0.81,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.81,
+        "endSec": 0.85,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.85,
+        "endSec": 1.3774,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_sv_sjukskoterska": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "sjuksköterska",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.07,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.07,
+        "endSec": 0.13,
+        "xsampa": "ɧ",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.13,
+        "endSec": 0.19,
+        "xsampa": "ʉː",
+        "ipa": "ʉː"
+      },
+      {
+        "startSec": 0.19,
+        "endSec": 0.24,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.3,
+        "xsampa": "ɧ",
+        "ipa": "ɧ"
+      },
+      {
+        "startSec": 0.3,
+        "endSec": 0.4,
+        "xsampa": "øː",
+        "ipa": "øː"
+      },
+      {
+        "startSec": 0.4,
+        "endSec": 0.5,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.5,
+        "endSec": 0.56,
+        "xsampa": "ɛ",
+        "ipa": "ɛ"
+      },
+      {
+        "startSec": 0.56,
+        "endSec": 0.62,
+        "xsampa": "ʂ",
+        "ipa": "ʂ"
+      },
+      {
+        "startSec": 0.62,
+        "endSec": 0.74,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.74,
+        "endSec": 0.93,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.93,
+        "endSec": 1.6013,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_uk_shchastya": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "щастя",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.12,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.12,
+        "endSec": 0.25,
+        "xsampa": "ʃ",
+        "ipa": "ʃ"
+      },
+      {
+        "startSec": 0.25,
+        "endSec": 0.33,
+        "xsampa": "t͡ʃ",
+        "ipa": "t͡ʃ"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.54,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.8,
+        "xsampa": "sʲ",
+        "ipa": "sʲ"
+      },
+      {
+        "startSec": 0.8,
+        "endSec": 0.85,
+        "xsampa": "tʲ",
+        "ipa": "tʲ"
+      },
+      {
+        "startSec": 0.85,
+        "endSec": 0.93,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.93,
+        "endSec": 1.0874,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_uk_bdzhola": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "бджола",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.05,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.05,
+        "endSec": 0.1,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.18,
+        "xsampa": "d͡ʒ",
+        "ipa": "d͡ʒ"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.24,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.24,
+        "endSec": 0.32,
+        "xsampa": "l",
+        "ipa": "l"
+      },
+      {
+        "startSec": 0.32,
+        "endSec": 0.86,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.86,
+        "endSec": 0.9715,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_uk_dzvinok": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "дзвінок",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.1,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.18,
+        "xsampa": "d͡zʲ",
+        "ipa": "d͡zʲ"
+      },
+      {
+        "startSec": 0.18,
+        "endSec": 0.23,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.23,
+        "endSec": 0.29,
+        "xsampa": "i",
+        "ipa": "i"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.34,
+        "xsampa": "n",
+        "ipa": "n"
+      },
+      {
+        "startSec": 0.34,
+        "endSec": 0.65,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.65,
+        "endSec": 0.7,
+        "xsampa": "k",
+        "ipa": "k"
+      },
+      {
+        "startSec": 0.7,
+        "endSec": 1.0067,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_uk_vchytel": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "вчитель",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.17,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.17,
+        "endSec": 0.21,
+        "xsampa": "w",
+        "ipa": "w"
+      },
+      {
+        "startSec": 0.21,
+        "endSec": 0.33,
+        "xsampa": "t͡ʃ",
+        "ipa": "t͡ʃ"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.45,
+        "xsampa": "ɪ",
+        "ipa": "ɪ"
+      },
+      {
+        "startSec": 0.45,
+        "endSec": 0.61,
+        "xsampa": "t",
+        "ipa": "t"
+      },
+      {
+        "startSec": 0.61,
+        "endSec": 0.67,
+        "xsampa": "ɛ",
+        "ipa": "ɛ"
+      },
+      {
+        "startSec": 0.67,
+        "endSec": 0.77,
+        "xsampa": "lʲ",
+        "ipa": "lʲ"
+      },
+      {
+        "startSec": 0.77,
+        "endSec": 0.9106,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "seq_uk_zdorovya": {
+    "engine": "Acoustic Viterbi (uk)",
+    "word": "здоров'я",
+    "lang": "uk-UA",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.28,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.28,
+        "endSec": 0.33,
+        "xsampa": "z",
+        "ipa": "z"
+      },
+      {
+        "startSec": 0.33,
+        "endSec": 0.38,
+        "xsampa": "d",
+        "ipa": "d"
+      },
+      {
+        "startSec": 0.38,
+        "endSec": 0.44,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.44,
+        "endSec": 0.48,
+        "xsampa": "r",
+        "ipa": "r"
+      },
+      {
+        "startSec": 0.48,
+        "endSec": 0.54,
+        "xsampa": "ɔ",
+        "ipa": "ɔ"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.59,
+        "xsampa": "ʋ",
+        "ipa": "ʋ"
+      },
+      {
+        "startSec": 0.59,
+        "endSec": 0.63,
+        "xsampa": "j",
+        "ipa": "j"
+      },
+      {
+        "startSec": 0.63,
+        "endSec": 0.69,
+        "xsampa": "ɑ",
+        "ipa": "ɑ"
+      },
+      {
+        "startSec": 0.69,
+        "endSec": 1.5637,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  },
+  "sv_y_short": {
+    "engine": "Acoustic Viterbi (sv)",
+    "word": "bygga",
+    "lang": "sv-SE",
+    "intervals": [
+      {
+        "startSec": 0.0,
+        "endSec": 0.1,
+        "xsampa": "sil",
+        "ipa": "sil"
+      },
+      {
+        "startSec": 0.1,
+        "endSec": 0.15,
+        "xsampa": "b",
+        "ipa": "b"
+      },
+      {
+        "startSec": 0.15,
+        "endSec": 0.29,
+        "xsampa": "ʏ",
+        "ipa": "ʏ"
+      },
+      {
+        "startSec": 0.29,
+        "endSec": 0.54,
+        "xsampa": "ɡ",
+        "ipa": "ɡ"
+      },
+      {
+        "startSec": 0.54,
+        "endSec": 0.68,
+        "xsampa": "a",
+        "ipa": "a"
+      },
+      {
+        "startSec": 0.68,
+        "endSec": 0.8665,
+        "xsampa": "sil",
+        "ipa": "sil"
+      }
+    ]
+  }
+}

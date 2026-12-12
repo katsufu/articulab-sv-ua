@@ -1,0 +1,11 @@
+node_modules/
+dist/
+qa_snapshots/
+assets/audio_raw/
+assets/audio_16k/
+.DS_Store
+*.log
+.env
+.env.local
+__pycache__/
+*.pyc
